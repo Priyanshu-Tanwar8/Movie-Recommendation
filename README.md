@@ -2,6 +2,8 @@
 
 
 <img width="480" height="258" alt="bird1" src="https://github.com/user-attachments/assets/bb832019-0a99-4df6-8050-ed4b50974071" />
+
+
 💡Inspiration
 Movies have always been a significant part of entertainment in our history, and particularly in this current world, which is undergoing a pandemic, movies have played a significant role in helping people relax their minds. However, after watching a film, the next significant question is "WHAT NEXT?" It's the most perplexing issue that practically everyone has, and I've made this project to address it. In this project, I'll make a movie recommendation system based on what the user watches. This model will employ a content-based filtering mechanism to provide the user with recommended movies and inform them about comparable films based on their choices.
 
